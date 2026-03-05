@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rhythmic Transmitters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="webcam" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+
+  <div id="status">Initializing...</div>
+
+  <button id="toggleControls">Settings</button>
+
+  <div id="controls" class="hidden">
+    <h3>Visualization</h3>
+
+    <div class="control-row">
+      <label for="trailLength">Trail Length</label>
+      <input type="range" id="trailLength" min="30" max="300" step="10">
+      <span class="val" id="trailLengthVal">120</span>
+    </div>
+
+    <div class="control-row">
+      <label for="lineWidth">Line Width</label>
+      <input type="range" id="lineWidth" min="1" max="20" step="1">
+      <span class="val" id="lineWidthVal">8</span>
+    </div>
+
+    <div class="control-row">
+      <label for="webcamOpacity">Webcam</label>
+      <input type="range" id="webcamOpacity" min="0" max="50" step="5">
+      <span class="val" id="webcamOpacityVal">15%</span>
+    </div>
+
+    <div class="control-row">
+      <label for="glowToggle">Glow Effect</label>
+      <input type="checkbox" id="glowToggle" checked>
+    </div>
+
+    <div class="control-row">
+      <label for="relationalToggle">Connections</label>
+      <input type="checkbox" id="relationalToggle" checked>
+    </div>
+
+    <button id="fullscreenBtn">Fullscreen (F)</button>
+    <div class="hint">H = toggle settings &middot; F = fullscreen</div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
